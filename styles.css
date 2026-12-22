@@ -26,3 +26,8 @@ body.modal-open{overflow:hidden}
 .apex-mark{position:absolute;left:22px;bottom:22px;font-size:38px;line-height:.86;letter-spacing:-.08em;font-weight:900;color:#eaf6ff;text-shadow:0 3px 22px #0009}
 .apex-mark b{color:#69c5ed}
 @media(max-width:650px){.download-dialog{padding:27px 20px}.download-dialog h2{font-size:25px}}
+
+/* Apex Drive cover art */
+.game-cover.cover-apex{background:#111827 url("assets/apex-drive.svg") center/cover no-repeat}
+.game-cover.cover-apex .cover-noise{background:linear-gradient(180deg,transparent 55%,rgba(4,9,16,.22))}
+.game-cover.cover-apex .apex-mark{display:none}
