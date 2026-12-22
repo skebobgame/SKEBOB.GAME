@@ -72,7 +72,7 @@
     <section class="games-section page-width" id="games">
       <div class="section-heading">
         <div><div class="section-kicker">БИБЛИОТЕКА <span> / GAME LIBRARY</span></div><h2>НАШИ ИГРЫ</h2></div>
-        <div class="library-count"><strong id="gameCount">02</strong><span>ПРОЕКТА</span></div>
+        <div class="library-count"><strong id="gameCount">03</strong><span>ПРОЕКТА</span></div>
       </div>
       <div class="library-toolbar">
         <label class="search-box"><span>⌕</span><input id="gameSearch" type="search" placeholder="Найти игру..." autocomplete="off"><kbd>⌘ K</kbd></label>
@@ -84,16 +84,19 @@
       </div>
       <div class="game-grid" id="gameGrid">
         <article class="game-card" data-name="save the president мистер берегись" data-status="released">
-          <a class="game-cover cover-president" href="https://playful-bunny-bb0ad7.netlify.app/" target="_blank" rel="noopener">
+          <a class="game-cover cover-president" href="#download" data-download-game="president">
             <div class="cover-noise"></div><span class="cover-index">01 / ACTION</span><div class="president-art"><span>SP</span></div><div class="cover-title">SAVE THE<br><b>PRESIDENT</b></div><span class="cover-arrow">↗</span>
           </a>
           <div class="game-card-info"><div><h3>Save the President</h3><p>Экшен · 3D · От третьего лица</p></div><span class="game-state available">Доступно</span></div>
-          <div class="game-card-bottom"><span>МОЖНО ИГРАТЬ</span><a href="https://playful-bunny-bb0ad7.netlify.app/" target="_blank" rel="noopener">Открыть игру ↗</a></div>
+          <div class="game-card-bottom"><span>ANDROID · WINDOWS</span><a href="#download" data-download-game="president">Скачать игру ↓</a></div>
         </article>
-        <article class="game-card" data-name="bimegi бимка автомобильный симулятор" data-status="development">
-          <a class="game-cover cover-bimegi" href="#about">
-            <div class="cover-noise"></div><span class="cover-index">02 / SIMULATION</span><div class="road-lines"></div><div class="car-shape"><i></i></div><div class="cover-title">BIMEGI<br><b>DRIVE</b></div><span class="cover-arrow">↗</span>
-          </a>
+        <article class="game-card" data-name="apex drive автомобильная игра" data-status="released">
+          <a class="game-cover cover-apex" href="#download" data-download-game="apex"><div class="cover-noise"></div><span class="cover-index">02 / DRIVING</span><div class="apex-mark">APEX<br><b>DRIVE</b></div><span class="cover-arrow">↗</span></a>
+          <div class="game-card-info"><div><h3>Apex Drive</h3><p>Автомобильная игра · Windows</p></div><span class="game-state available">Доступно</span></div>
+          <div class="game-card-bottom"><span>WINDOWS x64</span><a href="#download" data-download-game="apex">Скачать игру ↓</a></div>
+        </article>
+        <article class="game-card" data-name="bimegi drive автосимулятор" data-status="development">
+          <a class="game-cover cover-bimegi" href="#about"><div class="cover-noise"></div><span class="cover-index">03 / SIMULATION</span><div class="road-lines"></div><div class="car-shape"><i></i></div><div class="cover-title">BIMEGI<br><b>DRIVE</b></div><span class="cover-arrow">↗</span></a>
           <div class="game-card-info"><div><h3>Bimegi Drive</h3><p>Автосимулятор · Физика · Открытый мир</p></div><span class="game-state developing">В разработке</span></div>
           <div class="game-card-bottom"><span>РАЗРАБОТКА</span><a href="#about">О проекте ↗</a></div>
         </article>
@@ -115,6 +118,16 @@
     </section>
   </main>
 
+  <div class="download-modal" id="downloadModal" aria-hidden="true">
+    <div class="download-backdrop" data-close-download></div>
+    <section class="download-dialog" role="dialog" aria-modal="true" aria-labelledby="downloadTitle">
+      <button class="download-close" type="button" aria-label="Закрыть" data-close-download>×</button>
+      <div class="section-kicker">SKEBOB.GAME <span>/ DOWNLOAD</span></div>
+      <h2 id="downloadTitle">Скачать игру</h2><p class="download-subtitle" id="downloadSubtitle">Выберите платформу</p>
+      <div class="download-options" id="downloadOptions"></div>
+      <p class="download-footnote">Файлы будут доступны после публикации сборок.</p>
+    </section>
+  </div>
   <footer class="site-footer">
     <div class="page-width footer-main"><a class="brand" href="#"><span class="brand-mark">S</span><span class="brand-name">SKEBOB<span>.GAME</span><small>INDEPENDENT GAME STUDIO</small></span></a><p>Создаём. Играем. Повторяем.</p><a href="https://github.com/skebobgame" target="_blank" rel="noopener">GITHUB ↗</a></div>
     <div class="page-width footer-bottom"><span>© 2026 SKEBOB.GAME</span><span>СДЕЛАНО С УВЛЕЧЕНИЕМ К ИГРАМ</span><a href="#home">НАВЕРХ ↑</a></div>
