@@ -7,6 +7,8 @@
 - `index.html` — разметка главной страницы.
 - `styles.css` — оформление, адаптивная версия и игровые обложки.
 - `app.js` — поиск, фильтры каталога и мобильное меню.
+- `assets/save-the-president.webp` — иллюстрация для Save the President.
+- `assets/bimegi-drive.webp` — иллюстрация для Bimegi Drive.
 
 ## Запуск локально
 
