@@ -7,6 +7,62 @@
   const menuToggle = document.querySelector('#menuToggle');
   const nav = document.querySelector('#mainNav');
   let activeFilter = 'all';
+  const modal = document.querySelector('#downloadModal');
+  const modalTitle = document.querySelector('#downloadTitle');
+  const modalSubtitle = document.querySelector('#downloadSubtitle');
+  const downloadOptions = document.querySelector('#downloadOptions');
+
+  const release = 'https://github.com/skebobgame/SKEBOB.GAME/releases/latest/download/';
+  const games = {
+    president: {
+      title: 'Save the President',
+      subtitle: 'Выберите платформу для своей версии игры.',
+      options: [
+        { icon: '▣', name: 'Android', detail: 'APK · Смартфоны', file: 'Save-the-President.apk' },
+        { icon: '▰', name: 'Windows x64', detail: 'EXE · Компьютеры', file: 'Save%20the%20president.exe' }
+      ]
+    },
+    apex: {
+      title: 'Apex Drive',
+      subtitle: 'Версия для компьютеров Windows.',
+      options: [
+        { icon: '▰', name: 'Windows x64', detail: 'EXE · Компьютеры', file: 'Apex%20Drive.exe' }
+      ]
+    }
+  };
+
+  function openDownload(key) {
+    const game = games[key];
+    if (!game || !modal || !downloadOptions) return;
+    modalTitle.textContent = game.title;
+    modalSubtitle.textContent = game.subtitle;
+    downloadOptions.innerHTML = game.options.map(option => `
+      <a class="download-option" href="${release + option.file}" download>
+        <span class="download-option-icon">${option.icon}</span>
+        <span class="download-option-copy"><strong>${option.name}</strong><small>${option.detail}</small></span>
+        <span class="download-option-arrow">↓</span>
+      </a>`).join('');
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+  }
+
+  function closeDownload() {
+    modal?.classList.remove('is-open');
+    modal?.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
+  }
+
+  document.querySelectorAll('[data-download-game]').forEach(link => {
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      openDownload(link.dataset.downloadGame);
+    });
+  });
+  modal?.querySelectorAll('[data-close-download]').forEach(el => el.addEventListener('click', closeDownload));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeDownload();
+  });
 
   function applyFilters() {
     const query = (search?.value || '').trim().toLocaleLowerCase('ru');
