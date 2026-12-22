@@ -2,3 +2,27 @@
 @media(max-width:850px){.site-header{gap:20px}.main-nav{gap:17px}.hero{gap:20px}.hero-art{height:310px}.studio-inner{grid-template-columns:.45fr 1.55fr}.studio-mark{font-size:160px}}
 @media(max-width:650px){.page-width{width:min(100% - 32px,var(--max))}.site-header{height:66px;padding:0 16px;justify-content:space-between}.brand-mark{width:34px;height:34px}.brand-name{font-size:13px}.header-cta{display:none}.menu-toggle{display:flex;flex-direction:column;gap:5px;background:#1a2c3e;border:1px solid #344b60;border-radius:3px;padding:10px;cursor:pointer}.menu-toggle span{width:18px;height:2px;background:#c4e6f5}.main-nav{display:none;position:absolute;top:65px;left:0;right:0;height:auto;background:#111d2b;border-bottom:1px solid #34495e;padding:10px 16px 16px;flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.main-nav a{height:auto;padding:12px 4px;border-bottom:1px solid #26384b}.main-nav a:last-child{border:0}.hero{grid-template-columns:1fr;padding-top:55px;padding-bottom:40px;gap:32px}.hero h1{font-size:61px}.hero-art{height:270px;grid-row:1}.hero-meta{margin-top:30px}.featured{padding-bottom:55px}.featured-card{grid-template-columns:1fr}.featured-visual{min-height:185px}.featured-info{padding:24px}.featured-info h2{font-size:25px}.games-section{padding-bottom:65px}.section-heading h2{font-size:25px}.library-toolbar{align-items:stretch;flex-direction:column}.search-box{max-width:none;padding:5px}.filters{overflow:auto}.filter{white-space:nowrap}.game-grid{grid-template-columns:1fr;gap:15px}.game-cover{height:205px}.studio-inner{grid-template-columns:1fr;gap:0;padding-block:45px}.studio-mark{font-size:100px;height:95px}.studio-copy h2{font-size:38px}.news-section{padding:60px 0}.news-note{display:none}.news-row{grid-template-columns:30px 1fr;gap:10px}.news-row time{grid-column:2;text-align:left}.footer-main{padding-block:22px;flex-wrap:wrap}.footer-main p{order:3;width:100%;margin:0}.footer-bottom{gap:12px;flex-wrap:wrap;padding-block:14px}.footer-bottom span:nth-child(2){display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Platform download dialog */
+body.modal-open{overflow:hidden}
+.download-modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+.download-modal.is-open{visibility:visible;opacity:1}
+.download-backdrop{position:absolute;inset:0;background:rgba(2,8,15,.82);backdrop-filter:blur(8px)}
+.download-dialog{position:relative;width:min(100%,480px);padding:34px;background:linear-gradient(145deg,#17283a,#0e1926);border:1px solid #38536a;box-shadow:0 25px 90px #0009;transform:translateY(12px);transition:transform .2s}
+.download-modal.is-open .download-dialog{transform:translateY(0)}
+.download-close{position:absolute;right:17px;top:12px;border:0;background:transparent;color:#a9bfd0;font-size:28px;cursor:pointer}
+.download-dialog h2{font-size:30px;letter-spacing:-.05em;margin:12px 0 3px}
+.download-subtitle{color:#9aafc1;font-size:12px;margin:0 0 22px}
+.download-options{display:grid;gap:10px}
+.download-option{display:flex;align-items:center;gap:15px;padding:15px;background:#1a2c3e;border:1px solid #304a60;transition:.18s}
+.download-option:hover{background:#213b52;border-color:#65b8e9;transform:translateY(-2px)}
+.download-option-icon{width:42px;height:42px;display:grid;place-items:center;background:#284b65;color:#9bd9f7;font-size:23px}
+.download-option-copy{display:grid;gap:2px;flex:1}
+.download-option-copy strong{font-size:13px}
+.download-option-copy small{color:#8ca2b6;font-size:10px}
+.download-option-arrow{font-size:20px;color:#8bcaf0}
+.download-footnote{font-size:9px;color:#71869a;margin:18px 0 0}
+.cover-apex{background:radial-gradient(ellipse at 70% 45%,#285d7a 0,#142b40 38%,#0b1521 75%)}
+.apex-mark{position:absolute;left:22px;bottom:22px;font-size:38px;line-height:.86;letter-spacing:-.08em;font-weight:900;color:#eaf6ff;text-shadow:0 3px 22px #0009}
+.apex-mark b{color:#69c5ed}
+@media(max-width:650px){.download-dialog{padding:27px 20px}.download-dialog h2{font-size:25px}}
