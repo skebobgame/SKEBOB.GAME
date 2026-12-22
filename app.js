@@ -18,15 +18,15 @@
       title: 'Save the President',
       subtitle: 'Выберите платформу для своей версии игры.',
       options: [
-        { icon: '▣', name: 'Android', detail: 'APK · Смартфоны', file: 'Save-the-President.apk' },
-        { icon: '▰', name: 'Windows x64', detail: 'EXE · Компьютеры', file: 'Save%20the%20president.exe' }
+        { icon: '▣', name: 'Android', detail: 'APK · Смартфоны', file: 'Save.the.president.to.APK.apk' },
+        { icon: '▰', name: 'Windows x64', detail: 'EXE · Компьютеры', file: 'Save.the.president.exe' }
       ]
     },
     apex: {
       title: 'Apex Drive',
       subtitle: 'Версия для компьютеров Windows.',
       options: [
-        { icon: '▰', name: 'Windows x64', detail: 'EXE · Компьютеры', file: 'Apex%20Drive.exe' }
+        { icon: '▰', name: 'Windows x64', detail: 'EXE · Компьютеры', file: 'Apex.Drive.exe' }
       ]
     }
   };
