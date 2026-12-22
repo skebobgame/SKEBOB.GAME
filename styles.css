@@ -138,3 +138,41 @@ body.modal-open{overflow:hidden}
 @media(max-width:850px){.site-header{gap:22px}.main-nav{gap:19px}.hero{gap:28px}.hero-art{height:340px}.studio-inner{grid-template-columns:1fr}}
 @media(max-width:650px){.page-width{width:calc(100% - 32px)}.site-header{height:66px;padding:0 16px;justify-content:space-between}.brand-name{font-size:13px}.header-cta{display:none}.menu-toggle{display:flex;flex-direction:column;gap:5px;background:var(--ink);border:0;padding:10px;cursor:pointer}.menu-toggle span{width:18px;height:2px;background:white}.main-nav{display:none;position:absolute;top:65px;left:0;right:0;height:auto;background:var(--paper);border-bottom:1px solid var(--ink);padding:10px 16px 16px;flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.main-nav a{height:auto;padding:12px 4px;border-bottom:1px solid var(--line)}.main-nav a:last-child{border:0}.hero{grid-template-columns:1fr;padding-top:38px;padding-bottom:42px;gap:30px}.hero h1{font-size:clamp(58px,15vw,76px)}.hero-art{height:245px;grid-row:auto;box-shadow:7px 7px 0 var(--lime)}.hero-meta{margin-top:32px}.featured{padding-bottom:58px}.featured-card{grid-template-columns:1fr}.featured-visual{min-height:200px}.featured-info{padding:24px}.featured-info h2{font-size:27px}.games-section{padding-bottom:65px}.section-heading h2{font-size:29px}.library-toolbar{align-items:stretch;flex-direction:column}.search-box{max-width:none;padding:5px}.filters{overflow:auto}.filter{white-space:nowrap}.game-grid{grid-template-columns:1fr;gap:16px}.game-cover{height:225px}.studio-inner{grid-template-columns:1fr;gap:0;padding-block:45px}.studio-copy h2{font-size:40px}.news-section{padding:60px 0}.news-note{display:none}.news-row{grid-template-columns:30px 1fr;gap:10px}.news-row time{grid-column:2;text-align:left}.footer-main{padding-block:22px;flex-wrap:wrap}.footer-main p{order:3;width:100%;margin:0}.footer-bottom{gap:12px;flex-wrap:wrap;padding-block:14px}.footer-bottom span:nth-child(2){display:none}.download-dialog{padding:27px 20px}.download-dialog h2{font-size:26px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* DARK THEME */
+:root{color-scheme:dark;--paper:#080e17;--ink:#e8edf4;--muted:#929eac;--line:#263444;--orange:#ff684f;--lime:#b8e86b;--blue:#8dc9e8}
+body{background:#080e17;color:#e8edf4}
+.site-header{background:rgba(8,14,23,.94);border-color:#263444}
+.brand-name{color:#f2f5f8}.brand-name small{color:#8392a3}
+.main-nav a{color:#9aa8b8}.main-nav a:hover,.main-nav a.active{color:#fff;border-color:var(--orange)}
+.header-cta{background:#182536;color:#f4f7fb;border:1px solid #34485e}
+.hero-copy>p,.featured-info p,.game-card-info p,.news-row p{color:#a5b1bf}
+.hero-meta{color:#8392a3}.hero-meta i{background:#526173}
+.eyebrow,.section-kicker{color:#a6b3c2}
+.featured-card,.game-card{background:#101b29;border-color:#2b3b4e}
+.featured-card:hover,.game-card:hover{box-shadow:8px 8px 0 var(--orange)}
+.featured-visual:after{background:linear-gradient(90deg,transparent 60%,#101b29 100%)}
+.featured-bottom{border-color:#2b3b4e;color:#9aa8b8}
+.featured-bottom strong,.game-card-bottom a{color:#ff8069}
+.library-count,.search-box input::placeholder,.news-row time,.news-note{color:#8796a7}
+.library-toolbar{border-color:#2b3b4e}
+.search-box input{color:#f1f5f9}
+.search-box kbd{color:#a5b1bf;border-color:#394b60}
+.filter{color:#a5b1bf}.filter:hover,.filter.active{background:#e8edf4;color:#101722}
+.game-card-bottom{border-color:#2b3b4e;color:#98a6b6}
+.available{color:#b8edb4;background:#183522}.developing{color:#f0d58b;background:#3a3019}
+.studio-section{background:#0d1724;color:#edf2f7;border-color:#263444}
+.studio-copy p{color:#a5b1bf}
+.news-row{border-color:#263444}
+.site-footer{background:#050a11;color:#e8edf4}
+.site-footer .brand-name{color:#fff}.site-footer .brand-name small{color:#8796a7}
+.footer-main p{color:#9aa8b8}.footer-bottom{border-color:#263444;color:#8796a7}
+.download-dialog{background:#101b29;color:#edf2f7;border-color:#394b60}
+.download-subtitle,.download-footnote{color:#9aa8b8}
+.download-option{background:#172536;border-color:#34485e}
+.download-option-copy small{color:#9aa8b8}
+.download-option-icon{background:#080e17;color:var(--lime)}
+.download-close{color:#edf2f7}
+.empty-state{color:#a5b1bf;border-color:#526173}
+@media(max-width:650px){.main-nav{background:#0d1724;border-color:#263444}.main-nav a{border-color:#263444}}
