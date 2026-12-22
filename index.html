@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2a">
+  <meta name="description" content="SKEBOB.GAME — независимая игровая студия. Наши игры, новости и проекты в разработке.">
+  <title>SKEBOB.GAME — Игры, которые хочется запускать</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="top-line"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="SKEBOB.GAME — главная">
+      <span class="brand-mark">S</span>
+      <span class="brand-name">SKEBOB<span>.GAME</span><small>INDEPENDENT GAME STUDIO</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="#home">Главная</a>
+      <a href="#games">Игры</a>
+      <a href="#about">О студии</a>
+      <a href="#news">Новости</a>
+    </nav>
+    <a class="header-cta" href="#games">Наши проекты <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero page-width" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> НЕЗАВИСИМАЯ ИГРОВАЯ СТУДИЯ</div>
+        <h1>ИГРЫ.<br><em>БЕЗ ГРАНИЦ.</em></h1>
+        <p>Создаём игровые миры, необычные механики и проекты, в которые хочется возвращаться.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#games">Смотреть игры <span>→</span></a>
+          <a class="button button-quiet" href="#about">О студии</a>
+        </div>
+        <div class="hero-meta"><span>01</span><i></i><span>ИГРАЕМ ПО-СВОЕМУ</span></div>
+      </div>
+      <div class="hero-art" aria-label="Абстрактная игровая иллюстрация">
+        <div class="art-grid"></div>
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-core"><span>S</span></div>
+        <div class="art-label label-top">SKEBOB / STUDIO</div>
+        <div class="art-label label-bottom">CREATE · PLAY · REPEAT</div>
+        <div class="art-cross cross-one">+</div><div class="art-cross cross-two">+</div>
+        <div class="art-chip">EST. 2026</div>
+      </div>
+    </section>
+
+    <section class="featured page-width">
+      <div class="section-kicker">В ФОКУСЕ <span> / FEATURED</span></div>
+      <a class="featured-card" href="#games">
+        <div class="featured-visual">
+          <div class="featured-scan"></div>
+          <div class="featured-silhouette"><span>SP</span></div>
+          <div class="featured-stamp">SKEBOB ORIGINAL</div>
+        </div>
+        <div class="featured-info">
+          <div class="status"><span class="status-dot"></span> НАШ ПРОЕКТ</div>
+          <h2>Save the President</h2>
+          <p>Стань телохранителем, следи за обстановкой и не дай миссии сорваться. Динамичная игра от третьего лица.</p>
+          <div class="featured-bottom"><span>Экшен · 3D</span><strong>Подробнее <b>↗</b></strong></div>
+        </div>
+      </a>
+    </section>
+
+    <section class="games-section page-width" id="games">
+      <div class="section-heading">
+        <div><div class="section-kicker">БИБЛИОТЕКА <span> / GAME LIBRARY</span></div><h2>НАШИ ИГРЫ</h2></div>
+        <div class="library-count"><strong id="gameCount">02</strong><span>ПРОЕКТА</span></div>
+      </div>
+      <div class="library-toolbar">
+        <label class="search-box"><span>⌕</span><input id="gameSearch" type="search" placeholder="Найти игру..." autocomplete="off"><kbd>⌘ K</kbd></label>
+        <div class="filters" role="group" aria-label="Фильтр игр">
+          <button class="filter active" data-filter="all">Все игры</button>
+          <button class="filter" data-filter="released">Доступно</button>
+          <button class="filter" data-filter="development">В разработке</button>
+        </div>
+      </div>
+      <div class="game-grid" id="gameGrid">
+        <article class="game-card" data-name="save the president мистер берегись" data-status="released">
+          <a class="game-cover cover-president" href="https://playful-bunny-bb0ad7.netlify.app/" target="_blank" rel="noopener">
+            <div class="cover-noise"></div><span class="cover-index">01 / ACTION</span><div class="president-art"><span>SP</span></div><div class="cover-title">SAVE THE<br><b>PRESIDENT</b></div><span class="cover-arrow">↗</span>
+          </a>
+          <div class="game-card-info"><div><h3>Save the President</h3><p>Экшен · 3D · От третьего лица</p></div><span class="game-state available">Доступно</span></div>
+          <div class="game-card-bottom"><span>МОЖНО ИГРАТЬ</span><a href="https://playful-bunny-bb0ad7.netlify.app/" target="_blank" rel="noopener">Открыть игру ↗</a></div>
+        </article>
+        <article class="game-card" data-name="bimegi бимка автомобильный симулятор" data-status="development">
+          <a class="game-cover cover-bimegi" href="#about">
+            <div class="cover-noise"></div><span class="cover-index">02 / SIMULATION</span><div class="road-lines"></div><div class="car-shape"><i></i></div><div class="cover-title">BIMEGI<br><b>DRIVE</b></div><span class="cover-arrow">↗</span>
+          </a>
+          <div class="game-card-info"><div><h3>Bimegi Drive</h3><p>Автосимулятор · Физика · Открытый мир</p></div><span class="game-state developing">В разработке</span></div>
+          <div class="game-card-bottom"><span>РАЗРАБОТКА</span><a href="#about">О проекте ↗</a></div>
+        </article>
+      </div>
+      <div class="empty-state" id="emptyState" hidden>Ничего не найдено. Попробуй изменить запрос.</div>
+    </section>
+
+    <section class="studio-section" id="about">
+      <div class="page-width studio-inner">
+        <div class="studio-mark">S<span>.</span></div>
+        <div class="studio-copy"><div class="section-kicker">КТО МЫ <span> / ABOUT US</span></div><h2>МАЛЕНЬКАЯ<br>СТУДИЯ. <em>БОЛЬШИЕ</em><br>ИДЕИ.</h2><p>SKEBOB.GAME — независимая игровая студия. Мы экспериментируем с жанрами, создаём собственные проекты и шаг за шагом превращаем идеи в игры.</p><a class="text-link" href="https://github.com/skebobgame" target="_blank" rel="noopener">Следить за разработкой на GitHub <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="news-section page-width" id="news">
+      <div class="section-heading"><div><div class="section-kicker">СВЕЖЕЕ <span> / UPDATES</span></div><h2>НОВОСТИ СТУДИИ</h2></div><span class="news-note">ОБНОВЛЕНИЯ И АНОНСЫ</span></div>
+      <article class="news-row"><span class="news-number">01</span><div><h3>Запуск SKEBOB.GAME</h3><p>У студии появился собственный сайт. Здесь будут собраны наши игры и новости разработки.</p></div><time>22.12.2026</time></article>
+      <article class="news-row"><span class="news-number">02</span><div><h3>Новые проекты уже в работе</h3><p>Продолжаем развивать игровые идеи. Следите за обновлениями.</p></div><time>СКОРО</time></article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-main"><a class="brand" href="#"><span class="brand-mark">S</span><span class="brand-name">SKEBOB<span>.GAME</span><small>INDEPENDENT GAME STUDIO</small></span></a><p>Создаём. Играем. Повторяем.</p><a href="https://github.com/skebobgame" target="_blank" rel="noopener">GITHUB ↗</a></div>
+    <div class="page-width footer-bottom"><span>© 2026 SKEBOB.GAME</span><span>СДЕЛАНО С УВЛЕЧЕНИЕМ К ИГРАМ</span><a href="#home">НАВЕРХ ↑</a></div>
+  </footer>
+</body>
+</html>
