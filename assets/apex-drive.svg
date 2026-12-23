@@ -1,35 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
 <defs>
- <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f6a05e"/><stop offset=".48" stop-color="#5a4260"/><stop offset="1" stop-color="#101a2b"/></linearGradient>
- <linearGradient id="road" x2="0" y2="1"><stop stop-color="#3b4552"/><stop offset="1" stop-color="#090e18"/></linearGradient>
- <linearGradient id="car" x2="0" y2="1"><stop stop-color="#ff5c4d"/><stop offset=".55" stop-color="#c71322"/><stop offset="1" stop-color="#590d1a"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="14"/></filter>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101b3b"/><stop offset=".48" stop-color="#344b72"/><stop offset="1" stop-color="#f07854"/></linearGradient>
+ <linearGradient id="road" x2="0" y2="1"><stop stop-color="#343c4d"/><stop offset="1" stop-color="#080d18"/></linearGradient>
+ <linearGradient id="body" x2="0" y2="1"><stop stop-color="#e7f2ff"/><stop offset=".18" stop-color="#596f91"/><stop offset=".55" stop-color="#182c4d"/><stop offset="1" stop-color="#050b17"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#9fd8ff"/><stop offset="1" stop-color="#142b4c"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="20"/></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
 </defs>
 <rect width="1200" height="675" fill="url(#sky)"/>
-<circle cx="850" cy="300" r="95" fill="#ffc47b" opacity=".8" filter="url(#glow)"/>
-<circle cx="850" cy="300" r="62" fill="#ffd49a" opacity=".8"/>
-<path d="M0 370 95 240 160 320 255 180 360 340 460 220 565 350 700 245 820 360 940 210 1060 345 1200 240V480H0Z" fill="#1b2637"/>
-<path d="M0 420 150 330 260 400 400 300 550 415 700 335 850 420 1010 320 1200 410V520H0Z" fill="#263346"/>
-<path d="M0 475 Q600 390 1200 470V675H0Z" fill="url(#road)"/>
-<path d="M0 540 Q600 445 1200 535" fill="none" stroke="#f8b65f" stroke-width="8" opacity=".85"/>
-<path d="M0 580 Q600 485 1200 575" fill="none" stroke="#dbe4ed" stroke-width="4" opacity=".25"/>
-<path d="M0 520 Q210 460 390 475" fill="none" stroke="#e9f1f8" stroke-width="18" opacity=".2" filter="url(#glow)"/>
-<g transform="translate(145 320)">
- <ellipse cx="360" cy="250" rx="360" ry="55" fill="#02050a" opacity=".75"/>
- <path d="M70 190 120 115 245 60 495 58 610 112 710 158 745 205 730 250 640 264 100 265 35 235Z" fill="url(#car)" stroke="#220b13" stroke-width="9"/>
- <path d="M160 120 265 72 470 72 565 126Z" fill="#101c2c" stroke="#681522" stroke-width="8"/>
- <path d="M275 78V126M470 77 495 128" stroke="#8ba5b7" stroke-width="5" opacity=".45"/>
- <path d="M72 191 125 158 177 163 156 203 80 215Z" fill="#f7e5d1"/>
- <path d="M635 167 710 191 722 215 650 211Z" fill="#ffb5a0"/>
- <path d="M200 225H600" stroke="#f8a09b" stroke-width="5" opacity=".45"/>
- <circle cx="190" cy="245" r="63" fill="#080d15"/><circle cx="190" cy="245" r="35" fill="#697989"/><circle cx="190" cy="245" r="17" fill="#111a26"/>
- <circle cx="610" cy="245" r="63" fill="#080d15"/><circle cx="610" cy="245" r="35" fill="#697989"/><circle cx="610" cy="245" r="17" fill="#111a26"/>
+<circle cx="850" cy="250" r="115" fill="#ff9d75" opacity=".55" filter="url(#blur)"/>
+<path d="M0 370V270l70-30v130h20V220l80-40v220h20V270l80-55v200h30V255l70-35v200h35V290l70-40v175h35V300l70-35v170h35V250l75-35v220h35V275l75-50v210h35V260l70-40v220h35V285l85-45v200h35V290l80-45v205h35V280l65-30v200H0Z" fill="#172944"/>
+<g fill="#f7b88c" opacity=".75">
+<path d="M105 260h9v16h-9zm23-12h9v16h-9zm-23 42h9v16h-9zm112-55h10v18h-10zm24-14h10v18h-10zm-24 52h10v18h-10zm128 5h10v18h-10zm24-22h10v18h-10zm110 38h10v18h-10zm190-100h10v18h-10zm25 0h10v18h-10zm-25 34h10v18h-10zm135-52h10v18h-10zm24 28h10v18h-10zm125 35h10v18h-10zm24-22h10v18h-10z
+</path></g>
+<path d="M0 440 1200 390V675H0Z" fill="url(#road)"/>
+<path d="M0 470 1200 420" stroke="#ff9b72" stroke-width="5" opacity=".55"/>
+<path d="M0 620 1200 500" stroke="#d7eaff" stroke-width="4" opacity=".18"/>
+<path d="M560 675 670 430h28L635 675zm230 0L735 430h20l145 245z" fill="#e6edf8" opacity=".55"/>
+<path d="M0 540 330 475M940 495l260-55" stroke="#ff6c65" stroke-width="5" opacity=".5"/>
+<g transform="translate(165 270)">
+ <ellipse cx="470" cy="315" rx="440" ry="48" fill="#02050b" opacity=".85" filter="url(#shadow)"/>
+ <path d="M75 235 135 155 280 105 560 100 680 145 810 200 855 255 840 295 760 320 125 320 42 285Z" fill="url(#body)" stroke="#07101e" stroke-width="12"/>
+ <path d="M175 158 295 112 545 112 660 164 720 218 125 218Z" fill="url(#glass)" stroke="#a9c5e5" stroke-width="7"/>
+ <path d="M410 114 410 216M560 118 602 216" stroke="#c9e6ff" stroke-width="5" opacity=".55"/>
+ <path d="M120 239 210 222 205 253 95 270Z" fill="#d9f4ff"/>
+ <path d="M750 230 825 250 835 275 750 268Z" fill="#ff334e"/>
+ <path d="M80 285H820" stroke="#83cfff" stroke-width="5" opacity=".45"/>
+ <path d="M210 310h540" stroke="#050b16" stroke-width="10"/>
+ <circle cx="230" cy="300" r="76" fill="#03070e"/><circle cx="230" cy="300" r="45" fill="#879bb5"/><circle cx="230" cy="300" r="25" fill="#15243a"/><circle cx="230" cy="300" r="9" fill="#d7e8f7"/>
+ <circle cx="700" cy="300" r="76" fill="#03070e"/><circle cx="700" cy="300" r="45" fill="#879bb5"/><circle cx="700" cy="300" r="25" fill="#15243a"/><circle cx="700" cy="300" r="9" fill="#d7e8f7"/>
+ <path d="M780 250h95" stroke="#ff435a" stroke-width="8" opacity=".65" filter="url(#blur)"/>
 </g>
+<g fill="none" stroke="#9bdcff" opacity=".45"><path d="M0 390 1200 340" stroke-width="2"/><path d="M0 400 1200 350" stroke-width="1"/></g>
 <g font-family="Arial,sans-serif" font-weight="900" font-style="italic" text-anchor="end">
- <text x="1135" y="115" font-size="90" fill="#10131b" stroke="#10131b" stroke-width="18">APEX</text>
- <text x="1135" y="115" font-size="90" fill="#fff">APEX</text>
- <text x="1135" y="205" font-size="105" fill="#090d15" stroke="#090d15" stroke-width="20">DRIVE</text>
- <text x="1135" y="205" font-size="105" fill="#ed202e">DRIVE</text>
+ <text x="1135" y="112" font-size="90" fill="#07101e" stroke="#07101e" stroke-width="18">APEX</text><text x="1135" y="112" font-size="90" fill="#fff">APEX</text>
+ <text x="1135" y="202" font-size="105" fill="#07101e" stroke="#07101e" stroke-width="20">DRIVE</text><text x="1135" y="202" font-size="105" fill="#ff4056">DRIVE</text>
 </g>
-<path d="M750 225 1170 165M760 245 1170 190" stroke="#f12c3c" stroke-width="9" opacity=".85"/>
+<path d="M760 225 1170 165M770 245 1170 190" stroke="#ff4056" stroke-width="8" opacity=".8"/>
 </svg>
