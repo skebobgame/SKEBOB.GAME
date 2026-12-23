@@ -176,3 +176,14 @@ body{background:#080e17;color:#e8edf4}
 .download-close{color:#edf2f7}
 .empty-state{color:#a5b1bf;border-color:#526173}
 @media(max-width:650px){.main-nav{background:#0d1724;border-color:#263444}.main-nav a{border-color:#263444}}
+
+
+/* SAVE THE PRESIDENT 2 — COMING SOON */
+.cover-sequel{background:#111d32 url("assets/save-the-president-2.svg") center/cover no-repeat;isolation:isolate}
+.cover-sequel:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#080e17a8,transparent 58%);z-index:-1}
+.cover-sequel .cover-index{background:#ff684f;color:#fff}
+.sequel-cover-title{position:absolute;left:20px;bottom:65px;color:#fff;font-size:clamp(23px,3vw,35px);font-weight:900;line-height:.9;letter-spacing:-.07em;text-shadow:0 2px 12px #000b}
+.sequel-cover-title b{color:#ff8069}
+.sequel-cover-ribbon{position:absolute;left:20px;bottom:20px;background:#ff684f;color:#fff;padding:7px 11px;font-size:10px;font-weight:900;letter-spacing:.13em}
+.cover-sequel .cover-arrow{background:#b8e86b;color:#080e17}
+@media(max-width:650px){.cover-sequel{height:225px}.sequel-cover-title{font-size:27px}}
